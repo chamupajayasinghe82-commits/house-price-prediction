@@ -1,0 +1,4 @@
+area,bedrooms,bathrooms,stories,parking,mainroad,guestroom,basement,hotwaterheating,airconditioning,prefarea,furnishingstatus
+5000,3,2,2,1,yes,no,no,no,yes,no,semi-furnished
+7500,4,2,2,2,yes,yes,yes,no,yes,yes,furnished
+3000,2,1,1,0,yes,no,no,no,no,no,unfurnished

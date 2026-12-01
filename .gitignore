@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
